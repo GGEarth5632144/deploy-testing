@@ -1,0 +1,16 @@
+.glass-skeleton .ant-skeleton-title,
+.glass-skeleton .ant-skeleton-paragraph > li {
+  background: rgba(255, 255, 255, 0.25) !important;
+  backdrop-filter: blur(12px);
+  border-radius: 12px;
+}
+
+.glass-skeleton .ant-skeleton-title::after,
+.glass-skeleton .ant-skeleton-paragraph > li::after {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.2),
+    rgba(255, 255, 255, 0.4),
+    rgba(255, 255, 255, 0.2)
+  );
+}

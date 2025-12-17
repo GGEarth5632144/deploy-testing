@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  # === ส่วน Backend (Go) ===
+  backend:
+    image: ggearth563214/sut_backend:latest
+    build: ./backend
+    container_name: sut_backend
+    restart: always
+    expose:
+      - "8000"
+    volumes:
+      - ./backend/sut_database.db:/app/sut_database.db
+    networks:
+      - sutnet
+
+  # === ส่วน Frontend (React + Nginx) ===
+  frontend:
+    image: ggearth563214/sut_frontend:latest
+    build: ./frontend
+    container_name: sut_frontend
+    restart: always
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - sutnet
+
+  # === ส่วน Cloudflare Tunnel (แก้ตำแหน่งให้ถูกแล้ว) ===
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    restart: always
+    # ✅ ต้องใส่ network ให้เหมือนเพื่อน ไม่งั้นมองไม่เห็น frontend
+    networks:
+      - sutnet
+    command: tunnel --no-autoupdate run --token eyJhIjoiMTM2MDIyZWRhNjQyZjYxYmVkZDE0YzljZjUzZTExZDQiLCJ0IjoiNDc2YzUyY2QtY2JjYS00YmIwLWEwNTItZjkxYjg4NGM1ZmFhIiwicyI6Ill6YzVaRGhtTkdJdE5EQXpNUzAwTVRabExXRTVOekl0TVdGaVpHRXhaRFF3TlRSayJ9
+
+# สร้าง Network วงแลนเสมือนให้คุยกันได้
+networks:
+  sutnet:
+    driver: bridge

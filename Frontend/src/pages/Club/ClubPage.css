@@ -1,0 +1,82 @@
+.club-page-container {
+    padding: 24px;
+    background-color: #f9f9f9;
+    /* Softer background */
+    min-height: 100vh;
+}
+
+.club-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.club-filters {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* === Card Styling === */
+.club-card {
+    border-radius: 16px;
+    overflow: hidden;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    background: white;
+    position: relative;
+}
+
+.club-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(253, 111, 59, 0.2);
+    /* Orange glow */
+}
+
+.club-card .ant-card-cover img {
+    transition: transform 0.5s ease;
+}
+
+.club-card:hover .ant-card-cover img {
+    transform: scale(1.05);
+}
+
+.ant-card-meta-title {
+    font-weight: 700;
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 8px !important;
+}
+
+/* === Join Button (Hidden by default, shown on hover/focus) === */
+.join-btn-container {
+    margin-top: 12px;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+
+.club-card:hover .join-btn-container {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.join-btn {
+    background: linear-gradient(90deg, #fd6f3b 0%, #fec03c 100%);
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 20px;
+    width: 100%;
+    height: 36px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.join-btn:hover {
+    opacity: 0.9;
+}

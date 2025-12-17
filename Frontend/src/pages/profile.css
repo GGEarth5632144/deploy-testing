@@ -1,0 +1,79 @@
+.ant-input,
+.ant-select-selector,
+.ant-btn,
+.ant-dropdown-menu,
+.ant-menu,
+.ant-modal,
+.ant-form-item-label > label,
+.ant-typography {
+  font-family: "Raleway", "Kanit", sans-serif !important;
+}
+
+
+/* ทำให้ Input disabled ยังคงพื้นหลังขาว */
+.ant-input[disabled],
+.ant-input-disabled {
+  background-color: #ffffff !important;
+  color: #000000;
+  cursor: not-allowed;
+  opacity: 1 !important; /* กันไม่ให้จาง */
+  border: 1px solid #d9d9d9;
+}
+
+/* ทำให้ Select disabled ยังพื้นหลังขาว */
+.ant-select-disabled .ant-select-selector {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  opacity: 1 !important;
+  cursor: not-allowed;
+  border-color: #d9d9d9 !important;
+}
+
+/* ======== FORM LABEL (ชื่อฟิลด์ เช่น สิทธิ์การใช้งาน) ======== */
+.ant-form-item-label > label {
+  font-family: "Raleway", "Kanit", sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  color: #000000 !important;
+}
+
+/* ============ ปุ่ม submit หลัก ============ */
+.submit-btn {
+  margin-top: 10px;
+  padding: 10px 26px;
+
+  background: linear-gradient(90deg, #4c8cff, #6a5cff);
+  color: white;
+
+  border: none;
+  border-radius: 10px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: 0.25s ease;
+  
+}
+
+/* Hover สวย ๆ */
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);
+}
+
+/* สถานะ disabled (saving) */
+.submit-btn.saving,
+.submit-btn:disabled {
+  background: #9bb7ff !important;
+  cursor: not-allowed !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+/* สวยขึ้นอีกนิดตอน active */
+.submit-btn:active {
+  transform: scale(0.98);
+}

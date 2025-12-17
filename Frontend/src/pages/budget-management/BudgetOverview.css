@@ -1,0 +1,65 @@
+.budget-overview-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.page-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ff7043;
+}
+
+.page-subtitle {
+  color: #777;
+  margin-top: -8px;
+}
+
+.summary-grid {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.summary-card {
+  width: 260px;
+}
+
+.summary-card .label {
+  color: #666;
+}
+
+.summary-card .value {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.summary-card .value.remain {
+  color: #2f9a5b;
+}
+
+.action-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.activity-card {
+  /* padding is handled by Ant Card default or bodyStyle */
+}
+
+.activity-name {
+  margin: 0;
+  font-size: 18px;
+}
+
+.activity-sub {
+  margin: 0;
+  color: #666;
+}

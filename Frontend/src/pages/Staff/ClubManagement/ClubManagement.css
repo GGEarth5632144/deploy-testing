@@ -1,0 +1,208 @@
+.club-management-container {
+    padding: 24px;
+    background: radial-gradient(circle at 10% 20%, rgb(255, 246, 236) 0%, rgb(255, 255, 255) 90%);
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+}
+
+.club-management-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+/* Glassmorphism Card Style */
+.glass-card {
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05);
+    border-radius: 20px;
+    padding: 24px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+/* Stats Section */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.stat-icon-container {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+.stat-value {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.2;
+}
+
+.stat-label {
+    font-size: 14px;
+    color: #666;
+    font-weight: 500;
+}
+
+/* Main Content Grid */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 24px;
+}
+
+@media (max-width: 1200px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Table Styling Override */
+.club-table-card {
+    border-radius: 20px;
+    overflow: hidden;
+    border: none;
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(12px);
+}
+
+.ant-table-wrapper .ant-table {
+    background: transparent !important;
+}
+
+.ant-table-thead>tr>th {
+    background: rgba(255, 255, 255, 0.5) !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+    color: #666;
+    font-weight: 600;
+}
+
+.ant-table-tbody>tr>td {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.03) !important;
+}
+
+.ant-table-tbody>tr:hover>td {
+    background: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Action Buttons */
+.action-btn {
+    margin-right: 8px;
+    border-radius: 8px;
+}
+
+.primary-gradient-btn {
+    background: linear-gradient(135deg, #fd6f3b 0%, #fec03c 100%);
+    border: none;
+    color: white;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(253, 111, 59, 0.3);
+    transition: all 0.3s ease;
+    height: 44px;
+    border-radius: 12px;
+}
+
+.primary-gradient-btn:hover {
+    opacity: 0.95;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(253, 111, 59, 0.4);
+    color: white;
+}
+
+/* Quick Actions Panel */
+.quick-actions-panel {
+    height: fit-content;
+}
+
+.action-list-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.action-list-item:last-child {
+    border-bottom: none;
+}
+
+.action-list-item:hover {
+    padding-left: 8px;
+}
+
+.action-icon {
+    margin-right: 12px;
+    color: #fd6f3b;
+    background: rgba(253, 111, 59, 0.1);
+    padding: 8px;
+    border-radius: 8px;
+}
+
+/* Modal Styles */
+.centered-modal .ant-modal-content {
+    border-radius: 24px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+    padding: 0;
+    overflow: hidden;
+}
+
+.wizard-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.wizard-steps {
+    margin-bottom: 40px;
+}
+
+.wizard-content {
+    background: #fff;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    min-height: 400px;
+    border: 1px solid #f0f0f0;
+}
+
+.wizard-footer {
+    margin-top: 24px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.confirm-item {
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.confirm-label {
+    color: #8c8c8c;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.confirm-value {
+    color: #262626;
+    font-size: 16px;
+    font-weight: 500;
+}

@@ -1,0 +1,44 @@
+.budget-ant-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.page-title {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.page-subtitle {
+  color: #777;
+  margin-top: -8px;
+}
+
+.summary-grid {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.summary-card {
+  width: 260px;
+}
+
+.summary-card .label {
+  color: #666;
+}
+
+.summary-card .value {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.summary-card .value.remain {
+  color: #2f9a5b;
+}
+
+.action-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

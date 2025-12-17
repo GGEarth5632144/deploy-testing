@@ -1,0 +1,141 @@
+.user-management-container {
+    padding: 24px;
+    background: radial-gradient(circle at 10% 20%, rgb(255, 246, 236) 0%, rgb(255, 255, 255) 90%);
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+}
+
+.user-management-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+/* Glassmorphism Card Style */
+.glass-card {
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.05);
+    border-radius: 20px;
+    padding: 24px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+/* Stats Section */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.stat-icon-container {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+.stat-value {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.2;
+}
+
+.stat-label {
+    font-size: 14px;
+    color: #666;
+    font-weight: 500;
+}
+
+/* Table Styling Override */
+.user-table-card {
+    border-radius: 20px;
+    overflow: hidden;
+    border: none;
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(12px);
+    padding: 24px;
+}
+
+.ant-table-wrapper .ant-table {
+    background: transparent !important;
+}
+
+.ant-table-thead>tr>th {
+    background: rgba(255, 255, 255, 0.5) !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+    color: #666;
+    font-weight: 600;
+}
+
+.ant-table-tbody>tr>td {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.03) !important;
+}
+
+.ant-table-tbody>tr:hover>td {
+    background: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Action Buttons */
+.action-btn {
+    margin-right: 8px;
+    border-radius: 8px;
+}
+
+.primary-gradient-btn {
+    background: linear-gradient(135deg, #1677ff 0%, #00b96b 100%);
+    border: none;
+    color: white;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(22, 119, 255, 0.3);
+    transition: all 0.3s ease;
+    height: 44px;
+    border-radius: 12px;
+}
+
+.primary-gradient-btn:hover {
+    opacity: 0.95;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(22, 119, 255, 0.4);
+    color: white;
+}
+
+/* Modal Styles */
+.centered-modal .ant-modal-content {
+    border-radius: 24px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+    padding: 0;
+    overflow: hidden;
+}
+
+.ant-table-wrapper .ant-table-pagination.ant-pagination {
+    margin: 16px 0 !important;
+}
+
+.ant-tabs-nav {
+    margin-bottom: 24px !important;
+}
+
+.ant-tabs-tab {
+    padding: 12px 24px !important;
+    font-size: 15px !important;
+}
+
+.ant-tabs-tab-active .ant-tabs-tab-btn {
+    font-weight: 600;
+}

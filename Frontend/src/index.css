@@ -1,0 +1,72 @@
+/* กำหนดฟอนต์หลักให้ทั้งระบบ */
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+
+  background: #ffffff;
+  color: #000000;
+
+  /* ภาษาอังกฤษก่อน → Raleway
+     ภาษาไทย fallback → Kanit */
+  font-family: "Raleway", "Kanit", sans-serif !important;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ทำให้ทุก element ใช้ฟอนต์นี้ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  font-family: "Raleway", "Kanit", sans-serif !important;
+}
+
+/* ---- Ant Design Components Override ---- */
+
+/* ปุ่มทั้งหมด */
+.ant-btn,
+.ant-btn * {
+  font-family: "Raleway", "Kanit", sans-serif !important;
+}
+
+/* input, select, textarea */
+.ant-input,
+.ant-input *,
+.ant-input-affix-wrapper,
+.ant-select,
+.ant-select *,
+.ant-picker,
+.ant-picker * {
+  font-family: "Raleway", "Kanit", sans-serif !important;
+}
+
+/* Menu / Sidebar / Dropdown */
+.ant-menu,
+.ant-menu * {
+  font-family: "Raleway", "Kanit", sans-serif !important;
+}
+
+/* Modal / Message / Notification */
+.ant-modal,
+.ant-modal *,
+.ant-message,
+.ant-message * {
+  font-family: "Raleway", "Kanit", sans-serif !important;
+}
+
+/* Table */
+.ant-table,
+.ant-table * {
+  font-family: "Raleway", "Kanit", sans-serif !important;
+}
+
+/* Typography */
+.ant-typography,
+.ant-typography * {
+  font-family: "Raleway", "Kanit", sans-serif !important;
+}

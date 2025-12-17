@@ -1,0 +1,9 @@
+BackEnd/*.db
+BackEnd/*.db-shm
+BackEnd/*.db-wal
+
+# Ignore SQLite temporary files
+*.db-shm
+*.db-wal
+BackEnd/SUT-CLUB
+BackEnd/uploads/

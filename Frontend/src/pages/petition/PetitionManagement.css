@@ -1,0 +1,53 @@
+/* Container หลักของหน้า Petition */
+.petition-page-container {
+    padding: 10px;
+    /* ไม่ต้อง fix height ปล่อยให้ Layout จัดการ */
+}
+
+/* Glass Card Effect */
+.glass-card {
+    background: rgba(255, 255, 255, 0.9) !important;
+    border-radius: 20px !important;
+    border: 1px solid rgba(255, 255, 255, 0.6) !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05) !important;
+    overflow: hidden;
+}
+
+/* ปุ่มไล่สี (Gradient Button) */
+.primary-gradient-btn {
+    background: linear-gradient(135deg, #1677ff 0%, #0050b3 100%);
+    border: none;
+    box-shadow: 0 4px 10px rgba(22, 119, 255, 0.3);
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.primary-gradient-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(22, 119, 255, 0.4);
+    background: linear-gradient(135deg, #4096ff 0%, #1677ff 100%) !important;
+}
+
+/* ปรับแต่งตาราง */
+.custom-table .ant-table-thead > tr > th {
+    background: transparent !important;
+    color: #555;
+    font-weight: 600;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.custom-table .ant-table-tbody > tr > td {
+    padding: 20px 16px !important; /* เพิ่มพื้นที่ให้หายใจ */
+}
+
+.custom-table .ant-table-tbody > tr:hover > td {
+    background: rgba(22, 119, 255, 0.03) !important;
+}
+
+/* Input Search Focus Effect */
+.ant-input-affix-wrapper:focus,
+.ant-input-affix-wrapper-focused {
+    border-color: #1677ff;
+    box-shadow: 0 0 0 3px rgba(22, 119, 255, 0.1);
+}
